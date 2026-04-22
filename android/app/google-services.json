@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "19198942412",
+    "project_id": "loyal-polymer-316411",
+    "storage_bucket": "loyal-polymer-316411.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:19198942412:android:05dbd0b897e925e794f669",
+        "android_client_info": {
+          "package_name": "com.getparkingeasy"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "19198942412-8tudv6sq1tbf0cbtqdv5uu10ks8a4hui.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6CNQjTNTtEvI5vUkBlSDKmU0YmqFfiTI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "19198942412-8tudv6sq1tbf0cbtqdv5uu10ks8a4hui.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

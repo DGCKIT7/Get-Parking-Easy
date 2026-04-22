@@ -1,0 +1,25 @@
+import React from "react";
+import { View, ActivityIndicator, Modal } from "react-native";
+import theme from "../../theme";
+
+export default Loading = props => {
+  let { loading } = props;
+  if (!loading) return null;
+  return (
+    <View
+      style={{
+        position: "absolute",
+        top: 0,
+        bottom: 0,
+        left: 0,
+        right: 0,
+        alignItems: "center",
+        justifyContent: "center",
+        backgroundColor: "rgba(0,0,0,0.4)",
+        zIndex:999
+      }}
+    >
+      <ActivityIndicator size="large" color={theme.colors.skyBlue} />
+    </View>
+  );
+};

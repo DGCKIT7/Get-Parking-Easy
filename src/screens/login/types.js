@@ -1,0 +1,17 @@
+export const LOGIN_ACTION = "LOGIN_ACTION";
+export const LOGIN_SUCCESS = "LOGIN_SUCCESS";
+export const LOGIN_ERROR = "LOGIN_ERROR";
+export const LOGIN_LOADING = "LOGIN_LOADING";
+
+//Login up with facebook and google
+
+export const SOCIAL_LOGIN_ACTION = "SOCIAL_LOGIN_ACTION";
+export const SOCIAL_LOGIN_SUCCESS = "SOCIAL_LOGIN_SUCCESS";
+export const SOCIAL_LOGIN_ERROR = "SOCIAL_LOGIN_ERROR";
+export const SOCIAL_LOGIN_LOADING = "SOCIAL_LOGIN_LOADING";
+
+export const SET_DRIVER_NAME = "SET_DRIVER_NAME";
+
+export const CLEAR_ERROR = "CLEAR_ERROR";
+
+export const GET_LOGGED_IN_DRIVER_ACTION = "GET_LOGGED_IN_DRIVER_ACTION";

@@ -1,0 +1,18 @@
+export const SIGNUP_ACTION = "SIGNUP_ACTION";
+export const SIGNUP_SUCCESS = "SIGNUP_SUCCESS";
+export const SIGNUP_ERROR = "SIGNUP_ERROR";
+export const SIGNUP_LOADING = "SIGNUP_LOADING";
+
+//sign up with facebook and google
+
+export const SOCIAL_SIGNUP_ACTION = "SOCIAL_SIGNUP_ACTION";
+export const SOCIAL_SIGNUP_SUCCESS = "SOCIAL_SIGNUP_SUCCESS";
+export const SOCIAL_SIGNUP_ERROR = "SOCIAL_SIGNUP_ERROR";
+export const SOCIAL_SIGNUP_LOADING = "SOCIAL_SIGNUP_LOADING";
+
+export const T_AND_C_ACTION = "T_AND_C_ACTION";
+export const T_AND_C_SUCCESS = "T_AND_C_SUCCESS";
+export const T_AND_C_ERROR = "T_AND_C_ERROR";
+export const T_AND_C_LOADING = "T_AND_C_LOADING";
+
+export const CLEAR_ERROR = "CLEAR_ERROR";
